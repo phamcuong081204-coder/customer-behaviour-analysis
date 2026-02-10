@@ -56,7 +56,7 @@ Power BI is used to:
 
 ---
 
-## 6. Dashboard Preview
+## 6.   Dashboard Preview
 ![Customer Behaviour Dashboard](images/customer_behaviour_dashboard.png)
 
 ---
